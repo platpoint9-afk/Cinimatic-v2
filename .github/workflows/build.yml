@@ -11,7 +11,7 @@ jobs:
         with: { gradle-version: '8.7' }
       - name: Build
         run: |
-          unzip -q "$(ls CINEMATIC_Android_v*.zip | sort -V | tail -1)" -d fresh
+          unzip -q CINEMATIC_MX_STYLE_REBUILD_v2.zip -d fresh
           cd fresh/CINEMATIC_Android
           gradle assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
